@@ -6,5 +6,5 @@
 
 * [Question: is there no fine tune option in LM studio?](https://www.reddit.com/r/LMStudio/comments/18dd9z5/question_is_there_no_fine_tune_option_in_lm_studio/) - *no, I used Axolotl in the end* 
 * [QLoRA—How to Fine-tune an LLM on a Single GPU (w/ Python Code)](https://www.youtube.com/watch?v=XpoKB3usmKc&t=15s)
- 
+* [Use TorchTune to Fine Tune Llama 3 Locally](https://www.youtube.com/watch?v=7euBTCT0S2Q) 
 
